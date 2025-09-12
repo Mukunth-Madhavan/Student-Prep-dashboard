@@ -261,8 +261,8 @@
         <!-- Tabs Navigation -->
         <div class="mb-10">
             <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-2">
-                <!-- Added weekly plan tab to navigation -->
-                <div class="grid grid-cols-6 gap-1">
+                <!-- Added checklist tab to navigation -->
+                <div class="grid grid-cols-7 gap-1">
                     <button class="tab-btn active px-6 py-4 rounded-xl text-sm font-medium transition-all duration-300 bg-gray-900 text-white" data-tab="timers">
                         <i class="fas fa-clock mb-1 block text-lg"></i>
                         <div>Timers</div>
@@ -279,6 +279,10 @@
                         <i class="fas fa-calendar-week mb-1 block text-lg"></i>
                         <div>Weekly</div>
                     </button>
+                    <button class="tab-btn px-6 py-4 rounded-xl text-sm font-medium transition-all duration-300 text-gray-600 hover:text-gray-900 hover:bg-gray-50" data-tab="checklist">
+                        <i class="fas fa-check-square mb-1 block text-lg"></i>
+                        <div>Checklist</div>
+                    </button>
                     <button class="tab-btn px-6 py-4 rounded-xl text-sm font-medium transition-all duration-300 text-gray-600 hover:text-gray-900 hover:bg-gray-50" data-tab="points">
                         <i class="fas fa-trophy mb-1 block text-lg"></i>
                         <div>Points</div>
@@ -292,7 +296,7 @@
         </div>
 
         <!-- Timers Tab -->
-        <div id="timers" class="tab-content active">
+       <div id="timers" class="tab-content active">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 card-hover">
                     <div class="flex items-center gap-4 mb-6">
@@ -331,47 +335,47 @@
                     <div id="other-timer" class="text-2xl font-mono font-light text-gray-800">Set Date</div>
                 </div>
                 
-                <!-- Added three more customizable countdown timers -->
+                <!-- Custom Timer 1 -->
                 <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 card-hover">
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center">
-                            <i class="fas fa-calendar text-blue-700 text-xl"></i>
+                            <i class="fas fa-clock text-blue-700 text-xl"></i>
                         </div>
-                        <div class="w-full">
-                            <input type="text" id="custom-timer-1-name" placeholder="Timer Name" class="text-xl font-semibold text-gray-900 bg-transparent border-b border-gray-200 focus:border-gray-900 focus:outline-none mb-2 w-full">
-                            <input type="date" id="custom-timer-1-date" class="bg-gray-50 border border-gray-200 text-gray-700 rounded-lg px-3 py-2 text-sm font-light focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent">
+                        <div class="flex-1">
+                            <input type="text" id="custom-timer-1-name" placeholder="Timer Name" class="text-xl font-semibold text-gray-900 bg-transparent border-none outline-none w-full">
+                            <input type="date" id="custom-timer-1-date" class="mt-2 bg-gray-50 border border-gray-200 text-gray-700 rounded-lg px-3 py-2 text-sm font-light focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent w-full">
                         </div>
                     </div>
                     <div id="custom-timer-1" class="text-2xl font-mono font-light text-gray-800">Set Name & Date</div>
                 </div>
                 
-               <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 card-hover">
+                <!-- Custom Timer 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 card-hover">
                     <div class="flex items-center gap-4 mb-6">
-                        <div class="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center">
-                            <i class="fas fa-calendar text-yellow-700 text-xl"></i>
+                        <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center">
+                            <i class="fas fa-clock text-green-700 text-xl"></i>
                         </div>
-                        <div class="w-full">
-                            <input type="text" id="custom-timer-1-name" placeholder="Timer Name" class="text-xl font-semibold text-gray-900 bg-transparent border-b border-gray-200 focus:border-gray-900 focus:outline-none mb-2 w-full">
-                            <input type="date" id="custom-timer-1-date" class="bg-gray-50 border border-gray-200 text-gray-700 rounded-lg px-3 py-2 text-sm font-light focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent">
+                        <div class="flex-1">
+                            <input type="text" id="custom-timer-2-name" placeholder="Timer Name" class="text-xl font-semibold text-gray-900 bg-transparent border-none outline-none w-full">
+                            <input type="date" id="custom-timer-2-date" class="mt-2 bg-gray-50 border border-gray-200 text-gray-700 rounded-lg px-3 py-2 text-sm font-light focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent w-full">
                         </div>
                     </div>
-                    <div id="custom-timer-1" class="text-2xl font-mono font-light text-gray-800">Set Name & Date</div>
+                    <div id="custom-timer-2" class="text-2xl font-mono font-light text-gray-800">Set Name & Date</div>
                 </div>
                 
+                <!-- Custom Timer 3 -->
                 <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 card-hover">
                     <div class="flex items-center gap-4 mb-6">
                         <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center">
-                            <i class="fas fa-rocket text-purple-700 text-xl"></i>
+                            <i class="fas fa-clock text-purple-700 text-xl"></i>
                         </div>
-                        <div class="w-full">
-                            <input type="text" id="custom-timer-3-name" placeholder="Timer Name" class="text-xl font-semibold text-gray-900 bg-transparent border-b border-gray-200 focus:border-gray-900 focus:outline-none mb-2 w-full">
-                            <input type="date" id="custom-timer-3-date" class="bg-gray-50 border border-gray-200 text-gray-700 rounded-lg px-3 py-2 text-sm font-light focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent">
+                        <div class="flex-1">
+                            <input type="text" id="custom-timer-3-name" placeholder="Timer Name" class="text-xl font-semibold text-gray-900 bg-transparent border-none outline-none w-full">
+                            <input type="date" id="custom-timer-3-date" class="mt-2 bg-gray-50 border border-gray-200 text-gray-700 rounded-lg px-3 py-2 text-sm font-light focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent w-full">
                         </div>
                     </div>
                     <div id="custom-timer-3" class="text-2xl font-mono font-light text-gray-800">Set Name & Date</div>
                 </div>
-                
-                
             </div>
         </div>
 
@@ -1019,6 +1023,736 @@
                             <!-- Saved Sunday schedule will appear here -->
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Added new Checklist Tab -->
+    <div id="checklist" class="tab-content">
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 card-hover">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-gray-900 rounded-xl flex items-center justify-center">
+                        <i class="fas fa-check-square text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-semibold text-gray-900">PCM CS Class 12 Checklist</h3>
+                        <p class="text-gray-500 font-light">Track your study progress across all subjects</p>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <button onclick="viewChecklistHistory()" class="bg-blue-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-600 transition-colors">
+                        <i class="fas fa-history mr-1"></i>History
+                    </button>
+                    <button onclick="exportChecklistPDF()" class="bg-green-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-green-600 transition-colors">
+                        <i class="fas fa-file-pdf mr-1"></i>Export PDF
+                    </button>
+                </div>
+            </div>
+
+            <!-- Subject Checklist -->
+            <div class="space-y-4">
+                <!-- Physics -->
+                  <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <div class="bg-gradient-to-r from-green-50 to-green-100 p-4 cursor-pointer" onclick="toggleSubject('physics')">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-green-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-flask text-white"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold text-gray-900">Physics</h4>
+                                <span id="chemistry-progress" class="text-sm text-green-600 font-medium">0/112 completed</span>
+                            </div>
+                            <i id="chemistry-arrow" class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                        </div>
+                    </div>
+                    <div id="physics-content" class="hidden p-4 bg-white">
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-2 px-3 text-sm font-medium text-gray-700">Material</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ONESHOT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">NOTES</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TB</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TBQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">PYQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ASSIGNMENT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">Mock Test</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">JEE</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                   <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER ONE ELECTRIC CHARGES AND FIELDS</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER TWO ELECTROSTATIC POTENTIAL AND CAPACITANCE</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER THREE CURRENT ELECTRICITY
+</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER FOUR MOVING CHARGES AND MAGNETISM</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER FIVE MAGNETISM AND MATTER</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER SIX ELECTROMAGNETIC INDUCTION</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER SEVEN ALTERNATING CURRENT</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER EIGHT ELECTROMAGNETIC WAVES</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER EIGHT ELECTROMAGNETIC WAVES</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER TEN WAVE OPTICS</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER ELEVEN DUAL NATURE OF RADIATION AND MATTER</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER TWELVE ATOMS</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER THIRTEEN NUCLEI</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">CHAPTER FOURTEEN SEMICONDUCTOR ELECTRONICS: MATERIALS, DEVICES AND SIMPLE CIRCUITS
+</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chemistry -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <div class="bg-gradient-to-r from-green-50 to-green-100 p-4 cursor-pointer" onclick="toggleSubject('chemistry')">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-green-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-flask text-white"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold text-gray-900">Chemistry</h4>
+                                <span id="chemistry-progress" class="text-sm text-green-600 font-medium">0/80 completed</span>
+                            </div>
+                            <i id="chemistry-arrow" class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                        </div>
+                    </div>
+                    <div id="chemistry-content" class="hidden p-4 bg-white">
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-2 px-3 text-sm font-medium text-gray-700">Material</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ONESHOT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">NOTES</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TB</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TBQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">PYQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ASSIGNMENT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">Mock Test</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">JEE</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 1 Solutions</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 2 Electrochemistry</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 3 Chemical Kinetics</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 4 The d-and f-Block Elements</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 5 Coordination Compounds</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 6 Haloalkanes and Haloarenes</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 7 Alcohols, Phenols and Ethers</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 8 Aldehydes, Ketones and Carboxylic Acids </td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 9 Amines</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Unit 10 Biomolecules</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-green-600 rounded" onchange="updateProgress('chemistry')"></td>
+                                        
+                                    </tr>
+                            
+                            
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mathematics -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-4 cursor-pointer" onclick="toggleSubject('mathematics')">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-purple-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-calculator text-white"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold text-gray-900">Mathematics</h4>
+                                <span id="mathematics-progress" class="text-sm text-purple-600 font-medium">0/104 completed</span>
+                            </div>
+                            <i id="mathematics-arrow" class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                        </div>
+                    </div>
+                    <div id="mathematics-content" class="hidden p-4 bg-white">
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-2 px-3 text-sm font-medium text-gray-700">Material</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ONESHOT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">NOTES</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TB</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TBQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">PYQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ASSIGNMENT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">Mock Test</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">JEE</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">1. Relations and Functions </td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">2. Inverse Trigonometric Functionss</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">3. Matrices</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">4. Determinants </td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">5. Continuity and Differentiability</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">6. Application of Derivatives</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">7. Integrals</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">8. Application of Integrals</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">9. Differential Equations</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">10. Vector Algebra</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">11. Three Dimensional Geometry</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">12. Linear Programming</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">13. Probability </td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-purple-600 rounded" onchange="updateProgress('mathematics')"></td>
+                                    </tr>
+                                    
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computer Science -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <div class="bg-gradient-to-r from-orange-50 to-orange-100 p-4 cursor-pointer" onclick="toggleSubject('computer-science')">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center">
+                                    <i class="fas fa-laptop-code text-white"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold text-gray-900">Computer Science</h4>
+                                <span id="computer-science-progress" class="text-sm text-orange-600 font-medium">0/7 completed</span>
+                            </div>
+                            <i id="computer-science-arrow" class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                        </div>
+                    </div>
+                    <div id="computer-science-content" class="hidden p-4 bg-white">
+                        <div class="overflow-x-auto">
+                            <table class="w-full">
+                                <thead>
+                                    <tr class="border-b border-gray-200">
+                                        <th class="text-left py-2 px-3 text-sm font-medium text-gray-700">Material</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ONESHOT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">NOTES</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TB</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">TBQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">PYQ</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">ASSIGNMENT</th>
+                                        <th class="text-center py-2 px-3 text-sm font-medium text-gray-700">Mock Test</th>
+                                       
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 1 Functions</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                              <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 2 File Handling in Python</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                                      <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 3 Exception Handling</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                                      <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 4 Data Structures </td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                                      <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 5 Computer Networks</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                                      <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 6 Data Communication</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                                      <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 7 Database Concepts</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                                      <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 8 Structured Query Language (SQL)</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                                      <tr class="border-b border-gray-100">
+                                        <td class="py-3 px-3 font-medium text-gray-900">Chapter 10 Interfacing Python with MySQL</td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        <td class="text-center py-3 px-3"><input type="checkbox" class="w-4 h-4 text-orange-600 rounded" onchange="updateProgress('computer-science')"></td>
+                                        
+                                    </tr>
+                            
+                            
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Added History Modal -->
+    <div id="historyModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-2xl p-8 max-w-4xl w-full max-h-[80vh] overflow-y-auto">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-2xl font-semibold text-gray-900">Checklist History</h3>
+                    <button onclick="closeHistoryModal()" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                <div id="historyContent" class="space-y-4">
+                    <!-- History entries will be populated here -->
                 </div>
             </div>
         </div>
@@ -1816,6 +2550,205 @@
             if (e.target === this) {
                 closeConfirmationModal();
             }
+        });
+
+        // Checklist data storage
+        let checklistData = JSON.parse(localStorage.getItem('checklistData')) || {
+            physics: { completed: 0, total: 8, checkboxes: Array(8).fill(false) },
+            chemistry: { completed: 0, total: 8, checkboxes: Array(8).fill(false) },
+            mathematics: { completed: 0, total: 8, checkboxes: Array(8).fill(false) },
+            'computer-science': { completed: 0, total: 8, checkboxes: Array(8).fill(false) }
+        };
+
+        let checklistHistory = JSON.parse(localStorage.getItem('checklistHistory')) || [];
+
+        // Toggle subject expansion
+        function toggleSubject(subject) {
+            const content = document.getElementById(`${subject}-content`);
+            const arrow = document.getElementById(`${subject}-arrow`);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                arrow.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                arrow.classList.remove('rotate-180');
+            }
+        }
+
+        // Update progress for a subject
+        function updateProgress(subject) {
+            const checkboxes = document.querySelectorAll(`#${subject}-content input[type="checkbox"]`);
+            let completed = 0;
+            
+            checkboxes.forEach((checkbox, index) => {
+                if (checkbox.checked) {
+                    completed++;
+                    checklistData[subject].checkboxes[index] = true;
+                } else {
+                    checklistData[subject].checkboxes[index] = false;
+                }
+            });
+            
+            checklistData[subject].completed = completed;
+            
+            // Update progress display
+            const progressElement = document.getElementById(`${subject}-progress`);
+            progressElement.textContent = `${completed}/${checklistData[subject].total} completed`;
+            
+            // Save to localStorage
+            localStorage.setItem('checklistData', JSON.stringify(checklistData));
+            
+            // Add to history
+            const timestamp = new Date().toLocaleString();
+            const subjectName = subject.replace('-', ' ').replace(/\b\w/g, l => l.toUpperCase());
+            checklistHistory.unshift({
+                timestamp,
+                subject: subjectName,
+                action: checkbox.checked ? 'Completed' : 'Unchecked',
+                item: getCheckboxLabel(checkboxes, Array.from(checkboxes).indexOf(event.target)),
+                progress: `${completed}/${checklistData[subject].total}`
+            });
+            
+            // Keep only last 50 history entries
+            if (checklistHistory.length > 50) {
+                checklistHistory = checklistHistory.slice(0, 50);
+            }
+            
+            localStorage.setItem('checklistHistory', JSON.stringify(checklistHistory));
+        }
+
+        // Get checkbox label based on index
+        function getCheckboxLabel(checkboxes, index) {
+            const labels = ['ONESHOT', 'NOTES', 'TB', 'TBQ', 'PYQ', 'ASSIGNMENT', 'Mock Test', 'JEE'];
+            return labels[index] || 'Unknown';
+        }
+
+        // Load saved checklist data
+        function loadChecklistData() {
+            Object.keys(checklistData).forEach(subject => {
+                const checkboxes = document.querySelectorAll(`#${subject}-content input[type="checkbox"]`);
+                checkboxes.forEach((checkbox, index) => {
+                    checkbox.checked = checklistData[subject].checkboxes[index];
+                });
+                
+                // Update progress display
+                const progressElement = document.getElementById(`${subject}-progress`);
+                if (progressElement) {
+                    progressElement.textContent = `${checklistData[subject].completed}/${checklistData[subject].total} completed`;
+                }
+            });
+        }
+
+        // View checklist history
+        function viewChecklistHistory() {
+            const modal = document.getElementById('historyModal');
+            const content = document.getElementById('historyContent');
+            
+            if (checklistHistory.length === 0) {
+                content.innerHTML = '<p class="text-gray-500 text-center py-8">No history available yet.</p>';
+            } else {
+                content.innerHTML = checklistHistory.map(entry => `
+                    <div class="bg-gray-50 rounded-lg p-4 border border-gray-200">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h4 class="font-semibold text-gray-900">${entry.subject} - ${entry.item}</h4>
+                                <p class="text-sm text-gray-600">${entry.action} | Progress: ${entry.progress}</p>
+                            </div>
+                            <span class="text-xs text-gray-500">${entry.timestamp}</span>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            
+            modal.classList.remove('hidden');
+        }
+
+        // Close history modal
+        function closeHistoryModal() {
+            document.getElementById('historyModal').classList.add('hidden');
+        }
+
+        // Export checklist as PDF
+        function exportChecklistPDF() {
+            const printContent = generatePrintableChecklist();
+            const printWindow = window.open('', '_blank');
+            
+            printWindow.document.write(`
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>PCM CS Class 12 Checklist</title>
+                    <style>
+                        body { font-family: Arial, sans-serif; margin: 20px; }
+                        .header { text-align: center; margin-bottom: 30px; }
+                        .subject { margin-bottom: 25px; page-break-inside: avoid; }
+                        .subject-title { background: #f3f4f6; padding: 10px; font-weight: bold; border-radius: 5px; }
+                        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+                        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+                        th { background: #f9f9f9; }
+                        .completed { background: #dcfce7; }
+                        .pending { background: #fef3c7; }
+                        @media print { body { margin: 0; } }
+                    </style>
+                </head>
+                <body>
+                    ${printContent}
+                </body>
+                </html>
+            `);
+            
+            printWindow.document.close();
+            printWindow.print();
+        }
+
+        // Generate printable checklist content
+        function generatePrintableChecklist() {
+            const subjects = ['physics', 'chemistry', 'mathematics', 'computer-science'];
+            const subjectNames = ['Physics', 'Chemistry', 'Mathematics', 'Computer Science'];
+            const materials = ['ONESHOT', 'NOTES', 'TB', 'TBQ', 'PYQ', 'ASSIGNMENT', 'Mock Test', 'JEE'];
+            
+            let content = `
+                <div class="header">
+                    <h1>PCM CS Class 12 Checklist</h1>
+                    <p>Generated on: ${new Date().toLocaleDateString()}</p>
+                </div>
+            `;
+            
+            subjects.forEach((subject, index) => {
+                const data = checklistData[subject];
+                content += `
+                    <div class="subject">
+                        <div class="subject-title">${subjectNames[index]} (${data.completed}/${data.total} completed)</div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Material</th>
+                                    ${materials.map(material => `<th>${material}</th>`).join('')}
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>${subjectNames[index]}</td>
+                                    ${data.checkboxes.map(checked => 
+                                        `<td class="${checked ? 'completed' : 'pending'}">${checked ? '✓' : '○'}</td>`
+                                    ).join('')}
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+            });
+            
+            return content;
+        }
+
+        // Load checklist data when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Existing DOMContentLoaded code...
+            
+            // Load checklist data
+            setTimeout(loadChecklistData, 100);
         });
     </script>
 </body>
